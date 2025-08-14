@@ -1,0 +1,12 @@
+{
+  "name": "telegram-codigo-backend",
+  "version": "1.0.0",
+  "main": "api/send.js",
+  "type": "module",
+  "scripts": {
+    "start": "node api/send.js"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}
